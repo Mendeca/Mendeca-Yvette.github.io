@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MENDECA YVETTE— Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>MENDECA YVETTE</h1>
+    <p class="subtitle">Frontend developer • Designer • Problem solver</p>
+    <nav class="links">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>Short description. <a href="#">Demo</a> • <a href="#">Code</a></p>
+        </article>
+        <!-- copy card for more projects -->
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Short bio: what you do and what you’re learning / seeking.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:mendecayvettengatenyui@gmail.com">mendecayvettengatenyui@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/mendeca" target="_blank">github.com/mendeca</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Yvette</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
